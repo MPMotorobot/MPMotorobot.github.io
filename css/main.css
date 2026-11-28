@@ -15,7 +15,7 @@
     --resume-text: #ffffff;
     --radius: 8px;
 }
-:body.dark{
+body.dark{
     --header-bg: #1a1a1a;
   --bg-color: #121212;
   --text-color: #e0e0e0;
