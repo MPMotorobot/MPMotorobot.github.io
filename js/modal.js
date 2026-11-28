@@ -23,12 +23,12 @@ document.addEventListener("DOMContentLoaded", () => {
             img: "./image/preview_php.png",
             url: "https://yujenix.page.gd"
         },
-        calculator: {
+        myWork: {
             desc: {
-                en: "This site is not finished yet.",
-                ru: "Работа над этим сайтом ещё не завершена.",
-                ua: "Цей сайт ще не завершений.",
-                pl: "Ta strona nie jest jeszcze ukończona."
+                en: "Explore my projects, where I showcase my skills, creativity, and experience in web development. Each project represents my progress and practical approach to solving problems.",
+                ru: "Ознакомьтесь с моими проектами, в которых я демонстрирую свои навыки, креативность и опыт веб-разработки. Каждый проект отражает мой профессиональный рост и практический подход к решению задач.",
+                ua: "Ознайомтеся з моїми проєктами, у яких я демонструю свої навички, креативність та досвід веброзробки. Кожен проєкт відображає мій професійний розвиток і практичний підхід до розв'язання завдань.",
+                pl: "Poznaj moje projekty, w których prezentuję swoje umiejętności, kreatywność i doświadczenie w tworzeniu stron internetowych. Każdy projekt odzwierciedla mój rozwój i praktyczne podejście do rozwiązywania problemów."
             },
             tech: "JavaScript, HTML, CSS, PHP, MySQL",
             img: "",
