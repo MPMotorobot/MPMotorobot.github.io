@@ -16,18 +16,19 @@
     --radius: 8px;
 }
 body.dark{
-    --header-bg: #1a1a1a;
-  --bg-color: #121212;
-  --text-color: #e0e0e0;
-  --card-bg: #1e1e1e;
-  --nav-bg: #1a1a1a;
-  --box-shadow: rgb(255, 241, 241);
-  --bg-footer: #1a1a1a;
-  --resume-btn: #00f0ff;
-  --resume-text: #121212;
+    --header-bg: #0b101c;
+  --bg-color: #070b14;
+  --text-color: #ffffff;
+  --card-bg: #1e212b;
+  --nav-bg: #0b101c;
+  --box-shadow: rgba(201, 185, 138, 0.35);
+  --bg-footer: #0b101c;
+  --resume-btn: #e6d49a;
+  --resume-text: #070b14;
   --radius: 8px;
   --border-color: #8a8468;
   --border-hover: #c9b98a;
+  --text-muted: #a8abb5;
 }
 html {
     scroll-behavior: smooth;
