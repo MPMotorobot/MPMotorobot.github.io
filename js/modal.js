@@ -12,16 +12,16 @@ document.addEventListener("DOMContentLoaded", () => {
             img: "./image/preview_ms.png",
             url: "https://sites.google.com/view/server-maderatorworld"
         },
-        php_mysql: {
+        myGame: {
             desc: { 
-                en: "Testing site with Database MySQL with my training plan in gym.",
-                ru: "Тестирование сайта с использованием базы данных MySQL и моего тренировочного плана в спортзале",
-                ua: "Тестовий сайт з базою даних MySQL та моїм планом тренувань у тренажерному залі.",
-                pl: "Testuję witrynę z bazą danych MySQL z moim planem treningowym na siłowni.",
+                en: "A browser-based game featuring 25 challenging levels, unique bosses, and intense gameplay. Built with HTML, CSS, JavaScript, and Canvas API.",
+                ru: "Браузерная игра с 25 сложными уровнями, уникальными боссами и динамичным игровым процессом. Создана с использованием HTML, CSS, JavaScript и Canvas API.",
+                ua: "Браузерна гра з 25 складними рівнями, унікальними босами та динамічним ігровим процесом. Створена за допомогою HTML, CSS, JavaScript і Canvas API.",
+                pl: "Gra przeglądarkowa oferująca 25 wymagających poziomów, unikalnych bossów i intensywną rozgrywkę. Stworzona przy użyciu HTML, CSS, JavaScript i Canvas API.",
             },
-            tech: "PHP, MySQL, HTML",
-            img: "./image/preview_php.png",
-            url: "https://yujenix.page.gd"
+            tech: "HTML, CSS, JavaScript",
+            img: "./image/preview_my_game.png",
+            url: "https://mpmotorobot.github.io/Blind-Pulse-game-/"
         },
         myWork: {
             desc: {
