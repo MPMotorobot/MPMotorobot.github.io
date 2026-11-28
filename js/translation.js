@@ -166,7 +166,7 @@ const translations = {
     }
 };
 
-const langSelect = document.getElementById("language-select");
+const langSelect = document.getElementById("lang");
 
 const savedLang = localStorage.getItem("language") || "en";
 langSelect.value = savedLang;
