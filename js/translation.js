@@ -25,7 +25,7 @@ const translations = {
         project_title: "My Projects",
         minecraft: "Minecraft Server Website",
         php_mysql: "PHP and MySQL testing site",
-        calculator: "Calculator",
+        myWork: "My work",
         testJS: "In this website I will be testing JS",
         testJSLS: "In this website I will be testing Locale Storage in JS",
 
@@ -67,7 +67,7 @@ const translations = {
         project_title: "Мои проекты",
         minecraft: "Сайт сервера Minecraft",
         php_mysql: "Сайт для тестирования PHP и MySQL",
-        calculator: "Калькулятор",
+        myWork: "Мои работы",
         testJS: "На этом сайте я буду тестировать JavaScript.",
         testJSLS: "На этом сайте я буду тестировать локальное хранилище в JavaScript.",
         
@@ -108,7 +108,7 @@ const translations = {
         project_title: "Мої проєкти",
         minecraft: "Веб-сайт сервера Minecraft",
         php_mysql: "Сайт для тестування PHP та MySQL",
-        calculator: "Калькулятор",
+        myWork: "Мої роботи",
         testJS: "На цьому веб-сайті я буду тестувати JS",
         testJSLS: "На цьому вебсайті я буду тестувати локальне сховище на JS.",
 
@@ -149,7 +149,7 @@ const translations = {
         project_title: "Moje projekty",
         minecraft: "Strona serwera Minecraft",
         php_mysql: "Strona testowa PHP i MySQL",
-        calculator: "Kalkulator",
+        myWork: "Moje prace",
         testJS: "Na tej stronie będę testował JS",
         testJSLS: "Na tej stronie będę testował pamięć lokalną w JS",
 
