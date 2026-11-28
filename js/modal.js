@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 pl: "Poznaj moje projekty, w których prezentuję swoje umiejętności, kreatywność i doświadczenie w tworzeniu stron internetowych. Każdy projekt odzwierciedla mój rozwój i praktyczne podejście do rozwiązywania problemów."
             },
             tech: "JavaScript, HTML, CSS, PHP, MySQL",
-            img: "./image/preview_my_work",
+            img: "./image/preview_my_work.png",
             url: "https://yujenixprojects.gt.tc"
         },
         testJS: {
