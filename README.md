@@ -1,6 +1,6 @@
-# Frontend Developer Portfolio 🥊
+# Fullstack Developer Portfolio 🥊
 
-Hi! I'm **Yevhenii Yelisieiev**, a passionate beginner Frontend Developer based in Częstochowa, Poland. I am currently studying Computer Science and Programming, focusing on building clean, responsive, and user-friendly web applications.
+Hi! I'm **Yevhenii Yelisieiev**, a passionate beginner Fullstack Developer based in Częstochowa, Poland. I am currently studying Computer Science and Programming, focusing on building clean, responsive, and user-friendly web applications.
 
 ## 🚀 About the Project
 This repository hosts my personal portfolio website. It showcases my skills, current projects, and contact information. This project served as a great way to practice modern CSS techniques and DOM manipulation.
